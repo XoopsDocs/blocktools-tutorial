@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Block Tools Tutorial
+  structure:
+    - type: space
+      key: space-blocktools-tutorial
+      title: XOOPS Block Tools Tutorial
+      path: blocktools-tutorial
+      default: true
+      content:
+        directory: ./
